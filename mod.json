@@ -1,0 +1,13 @@
+
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "makarchuchik.frame-windows-counter",
+  "name": "Frame Windows Counter",
+  "version": "v1.0.0",
+  "developer": "Makarchuchik",
+  "description": "Frame window indicators for Geometry Dash"
+}
+8
