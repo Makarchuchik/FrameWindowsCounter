@@ -9,6 +9,14 @@ using namespace geode::prelude;
 
 class $modify(FWCInput, GJBaseGameLayer) {
     void handleButton(bool down, int button, bool isPlayer1) {
+if (!m_isEditor && button == 1) {
+    log::info(
+        "FWC: step={}, down={}, player1={}",
+        m_gameState.m_currentProgress,
+        down,
+        isPlayer1
+    );
+}
         GJBaseGameLayer::handleButton(down, button, isPlayer1);
 
         if (!down || button != 1 || m_isEditor)
