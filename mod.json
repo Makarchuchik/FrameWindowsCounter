@@ -1,6 +1,6 @@
 
 {
-  "geode": "v6.1.0",
+  "geode": "6.1.0",
   "gd": {
     "android": "2.2091"
   },
@@ -10,4 +10,4 @@
   "developer": "Makarchuchik",
   "description": "Frame window indicators for Geometry Dash"
 }
-8
+
