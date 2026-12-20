@@ -17,6 +17,23 @@ if (!m_isEditor && button == 1) {
         isPlayer1
     );
 }
+
+if (down && button == 1 && !m_isEditor) {
+    auto p = isPlayer1 ? m_player1 : m_player2;
+
+    if (p && !p->m_isDead) {
+        log::info(
+            "FWC_STATE: step={}, x={}, y={}, vy={}, ground={}, flipped={}",
+            m_gameState.m_currentProgress,
+            p->getPositionX(),
+            p->getPositionY(),
+            p->m_yVelocity,
+            p->m_isOnGround,
+            p->m_isUpsideDown
+        );
+    }
+}
+
         GJBaseGameLayer::handleButton(down, button, isPlayer1);
 
         if (!down || button != 1 || m_isEditor)
